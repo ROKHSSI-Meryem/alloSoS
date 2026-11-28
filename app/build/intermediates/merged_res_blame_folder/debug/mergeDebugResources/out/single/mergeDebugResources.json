@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.allosos.app-debug-47:/layout_widget_sos.xml.flat",
+        "source": "com.example.allosos.app-main-49:/layout/widget_sos.xml"
+    },
+    {
+        "merged": "com.example.allosos.app-debug-47:/xml_sos_widget_info.xml.flat",
+        "source": "com.example.allosos.app-main-49:/xml/sos_widget_info.xml"
+    },
+    {
+        "merged": "com.example.allosos.app-debug-47:/drawable-nodpi_logo_allosos.png.flat",
+        "source": "com.example.allosos.app-main-49:/drawable-nodpi/logo_allosos.png"
+    }
+]
