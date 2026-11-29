@@ -1,4 +1,0 @@
-com.example.allosos.test.app-androidTest-0 C:\Users\Ce_Pc\Downloads\AlloSOS_FIXED_v5\AlloSOS_Complet_Kotlin\app\build\generated\res\resValues\androidTest\debug
-com.example.allosos.test.app-mergeDebugAndroidTestResources-1 C:\Users\Ce_Pc\Downloads\AlloSOS_FIXED_v5\AlloSOS_Complet_Kotlin\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
-com.example.allosos.test.app-mergeDebugAndroidTestResources-2 C:\Users\Ce_Pc\Downloads\AlloSOS_FIXED_v5\AlloSOS_Complet_Kotlin\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
-com.example.allosos.test.app-debugAndroidTest-3 C:\Users\Ce_Pc\Downloads\AlloSOS_FIXED_v5\AlloSOS_Complet_Kotlin\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

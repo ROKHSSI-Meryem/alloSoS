@@ -1,4 +1,0 @@
-#Sat Nov 28 22:41:45 WEST 2026
-base.0=C\:\\Users\\Ce_Pc\\Downloads\\AlloSOS_FIXED_v5\\AlloSOS_Complet_Kotlin\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
-path.0=0/classes.dex
-renamed.0=classes.dex
