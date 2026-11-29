@@ -180,3 +180,26 @@ LIMITES ET SECURITE
 - Les tuiles OpenStreetMap sont gratuites sous réserve de leur politique d'utilisation. Le serveur public de tuiles n'offre pas de garantie d'illimité, de disponibilité ou de niveau de service pour une application commerciale à grande échelle. Pour une publication Play Store à grande audience, prévoir un fournisseur de tuiles adapté ou un serveur propre, tout en conservant les données OpenStreetMap et leur attribution.
 - Les Cloud Functions et FCM doivent être déployés et testés dans le vrai projet Firebase. Selon la configuration Firebase et les services utilisés, le déploiement peut nécessiter un plan de facturation.
 - Cette version est une base de développement à tester sur plusieurs appareils; elle n'est pas une garantie de secours d'urgence et ne remplace pas les services d'urgence locaux.
+MISE A JOUR 1.7 — FIREBASE REMOTE CONFIG
+- Dépendance firebase-config ajoutée. Fichier : RemoteConfigManager.kt.
+- Dans Firebase Console > Remote Config, créer ces paramètres puis « Publier les modifications » :
+    announcement_enabled (Boolean)  true/false : afficher la carte d'annonce sur l'accueil
+    announcement_icon    (String)   emoji, ex. 📢
+    announcement_title   (String)
+    announcement_message (String)
+    announcement_tone    (String)   "info" (lavande) ou "warning" (rose)
+    safety_tips          (String)   tableau JSON : ["Conseil 1","Conseil 2","Conseil 3"]
+- La carte d'annonce peut être fermée par l'utilisateur (✕) ; elle réapparaît seulement si le texte change.
+- Les conseils de sécurité (Paramètres > Conseils de prévention) viennent de safety_tips ; valeurs par défaut intégrées.
+- Les textes envoyés par Remote Config ne sont pas traduits automatiquement (FR/EN/AR) : saisir la langue voulue.
+- Intervalle de récupération : 1 h en release, immédiat en debug.
+
+PUBLIER REMOTE CONFIG SANS LA CONSOLE (Firebase CLI)
+- Générer remoteconfig.template.json avec la page HTML « AlloSOS Remote Config » (aperçu + export), ou l'éditer à la main.
+- Puis, depuis le dossier du projet :  firebase deploy --only remoteconfig
+
+MISE A JOUR — PAGE ALARME
+- La page « Chronomètre » est devenue « Alarme » : on choisit l'heure (sélecteur d'horloge), puis « Activer l'alarme ».
+- L'alarme utilise AlarmManager.setAlarmClock (heure exacte, même en veille). Si l'heure est déjà passée aujourd'hui, elle sonne demain.
+- À l'heure choisie : notification « Tout va bien ? ». Sans confirmation sous 2 minutes, l'alerte part vers les contacts autorisés (logique existante de SafetyAlarmReceiver, inchangée).
+- Boutons : « Je suis en sécurité » (clôture) et « Annuler l'alarme ». Les alarmes ne survivent pas à un redémarrage du téléphone.

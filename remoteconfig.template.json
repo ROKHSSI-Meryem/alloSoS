@@ -1,0 +1,13 @@
+{
+  "parameters": {
+    "announcement_enabled": { "defaultValue": { "value": "false" }, "valueType": "BOOLEAN" },
+    "announcement_icon": { "defaultValue": { "value": "📢" }, "valueType": "STRING" },
+    "announcement_title": { "defaultValue": { "value": "" }, "valueType": "STRING" },
+    "announcement_message": { "defaultValue": { "value": "" }, "valueType": "STRING" },
+    "announcement_tone": { "defaultValue": { "value": "info" }, "valueType": "STRING" },
+    "safety_tips": {
+      "defaultValue": { "value": "[\"Prévenez un proche de votre trajet.\",\"Gardez votre téléphone chargé.\",\"Restez dans les zones éclairées.\",\"En cas de danger immédiat, contactez les services d'urgence locaux.\"]" },
+      "valueType": "STRING"
+    }
+  }
+}
